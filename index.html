@@ -5,9 +5,9 @@
 <style>
 :root{color-scheme:light;--bg:#f5f2e9;--ink:#183a35;--muted:#526a62;--paper:#fffdf6;--line:#d6ddd0;--green:#20594b;--accent:#dca84c;--soft:#e3ece0;--shadow:0 12px 32px #173b3610}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,textarea{font:inherit}button{cursor:pointer}button:focus-visible,textarea:focus-visible{outline:3px solid #b47a21;outline-offset:3px}.wrap{max-width:1060px;margin:auto;padding:0 26px}.top{border-bottom:1px solid var(--line)}.bar{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:12px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.04em;font-size:1.35rem}.logo{width:40px;height:40px;border-radius:14px;background:var(--green);color:#ffe0a0;display:grid;place-items:center}.logo svg{width:26px}.tag{font-size:.78rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}.hero{margin:34px 0 24px;border-radius:25px;background:#173b36;color:#fff9e9;position:relative;overflow:hidden;padding:38px 38px 32px;min-height:248px;box-shadow:var(--shadow)}.hero:after{content:"";position:absolute;width:240px;height:240px;right:32px;bottom:-125px;border-radius:50%;background:#e4b55d;box-shadow:0 0 0 22px #e4b55d25,0 0 0 46px #e4b55d14;pointer-events:none}.hero .tag{color:#d8e6d3}.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(2.25rem,5vw,4rem);line-height:1.08;letter-spacing:-.045em;margin:16px 0 10px;max-width:740px;position:relative;z-index:1}.hero p{color:#e2eddf;max-width:600px;margin:0;position:relative;z-index:1}.layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(230px,1fr);gap:22px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow)}.eyebrow{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}.card h2,.card h3{font-family:Georgia,serif;font-weight:500;letter-spacing:-.035em;line-height:1.2}.card h2{font-size:2.15rem;margin:9px 0 8px}.card h3{font-size:1.5rem;margin:0 0 12px}.lead{font-size:1.08rem;color:var(--muted);margin:0 0 23px}.step{border-top:1px solid var(--line);padding:17px 0 8px}.step p{margin:5px 0 12px}.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:17px}.primary,.quiet{border-radius:12px;padding:10px 16px;font-weight:650;border:1px solid var(--green)}.primary{background:var(--green);color:white}.quiet{color:var(--green);background:transparent}.primary:hover,.quiet:hover{filter:brightness(.93)}.status{font-size:.9rem;color:var(--muted)}.side{display:grid;gap:18px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{background:var(--soft);border-radius:13px;padding:13px}.num{font:500 2rem/1.2 Georgia,serif}.stat small{color:var(--muted)}.archive{margin:25px 0 40px}.archive-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.archive-head h2{font:500 1.85rem Georgia,serif;margin:0}.entry{width:100%;display:flex;align-items:center;justify-content:space-between;text-align:left;gap:12px;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:15px 18px;border-radius:13px;margin:8px 0}.entry[aria-current=true]{border:2px solid var(--green)}.entry small{display:block;color:var(--muted)}.pill{font-size:.75rem;border-radius:20px;background:var(--soft);padding:4px 10px;white-space:nowrap}.note{width:100%;resize:vertical;min-height:85px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:10px;margin-top:8px}.foot{border-top:1px solid var(--line);padding:18px 0 25px;color:var(--muted);font-size:.85rem}.hidden{display:none!important}@media(max-width:700px){.wrap{padding:0 16px}.layout{grid-template-columns:1fr}.hero{padding:26px 22px;min-height:210px;margin-top:20px}.hero:after{width:130px;height:130px;right:-50px;bottom:-80px}.card{padding:20px}.bar{min-height:64px}.bar .tag{display:none}}@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#14241f;--ink:#e5eee2;--muted:#b2c4b8;--paper:#1d3029;--line:#3c5044;--green:#78b59b;--soft:#293e33;--shadow:none}.primary{color:#14241f}.logo{color:#173b36}.hero{background:#173b36}}
 .example{border-inline-start:3px solid var(--accent);padding:8px 16px;margin:16px 0;background:var(--soft)}.thought{background:#173b36;color:#fff9e9}.thought h3{color:#efce91;font:650 .9rem system-ui}.thought p{font:1.45rem/1.45 Georgia,serif;margin:0}</style></head><body><header class="top"><div class="wrap bar"><div class="brand"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 23h24M8 19a8 8 0 0 1 16 0M16 4v4M5 9l3 3M27 9l-3 3"/></svg></span>Daily Freshness</div><span class="tag">Growth journal</span></div></header>
-<main class="wrap"><section class="hero"><div class="tag" id="todayLabel"></div><h1>Small steps, better days.</h1><p>A daily practice in becoming more thoughtful, capable and kind.</p></section>
-<div class="layout"><section class="card" aria-labelledby="activity"><div class="eyebrow" id="dayLabel"></div><h2 id="activity"></h2><p class="lead" id="motivation"></p><div class="step"><div class="eyebrow">Today’s practice</div><p id="practice"></p><p id="steps"></p><div class="example"><strong>For example</strong><p id="example"></p></div></div><div class="step"><div class="eyebrow">Reflect</div><p id="question"></p><label for="note" class="status">Your private notes (optional)</label><textarea id="note" class="note" placeholder="Write a few thoughts…"></textarea></div><div class="actions"><button id="done" class="primary" type="button"></button><span id="status" class="status" role="status"></span></div></section>
-<aside class="side"><section class="card thought"><h3>A thought for the day</h3><p id="inspiration"></p></section><section class="card"><h3>Your progress</h3><div class="stats"><div class="stat"><div class="num" id="total">0</div><small>Days done</small></div><div class="stat"><div class="num" id="streak">0</div><small>Day streak</small></div></div><p class="status">Each completed practice counts toward your streak.</p></section><section class="card"><h3>How it works</h3><p>Read the practice, try it in your day, then mark it done. Return tomorrow for a new prompt.</p><p class="status">Progress and notes stay in this browser on this device. Clearing browser data removes them.</p></section></aside></div>
+<main class="wrap"><section class="hero"><div class="tag" id="todayLabel"></div><h1>Small steps, better days.</h1><p>Take a few minutes for yourself and the people you care about.</p></section>
+<div class="layout"><section class="card" aria-labelledby="activity"><div class="eyebrow" id="dayLabel"></div><h2 id="activity"></h2><p class="lead" id="motivation"></p><div class="step"><div class="eyebrow">Try this</div><p id="practice"></p><p id="steps"></p><div class="example"><strong>For example</strong><p id="example"></p></div></div><div class="step"><div class="eyebrow">Reflect</div><p id="question"></p><label for="note" class="status">Your private notes (optional)</label><textarea id="note" class="note" placeholder="Write a few thoughts…"></textarea></div><div class="actions"><button id="done" class="primary" type="button"></button><span id="status" class="status" role="status"></span></div></section>
+<aside class="side"><section class="card thought"><h3>A thought for the day</h3><p id="inspiration"></p></section><section class="card"><h3>Your progress</h3><div class="stats"><div class="stat"><div class="num" id="total">0</div><small>Days done</small></div><div class="stat"><div class="num" id="streak">0</div><small>Day streak</small></div></div><p class="status">Each completed practice counts toward your streak.</p></section><section class="card"><h3>How it works</h3><p>Try the activity when you have a few minutes. You can jot down a thought or simply mark it done.</p><p class="status">Progress and notes stay in this browser on this device. Clearing browser data removes them.</p></section></aside></div>
 <section class="archive"><div class="archive-head"><h2>Recent practices</h2><button type="button" id="more" class="quiet">Show more</button></div><div id="entries"></div></section></main><footer class="foot"><div class="wrap">Daily Freshness · One practice at a time · Dates follow Asia/Kolkata</div></footer>
 <script>
 const practices=[
@@ -15,7 +15,7 @@ const practices=[
 ['Offer appreciation','Gratitude grows when you express it.','Send someone a specific thank-you for something they did.','How did expressing appreciation change the interaction?'],
 ['Finish one small task','Momentum starts with a manageable promise.','Pick one overdue task that takes under 15 minutes and finish it.','What became easier after I began?'],
 ['Pause before reacting','A short pause can make room for wisdom.','When a frustrating moment arises, take three slow breaths before responding.','How did the pause affect my response?'],
-['Make space for feedback','Curiosity makes improvement possible.','Ask a trusted person for one suggestion about something you are learning. Listen without defending.','What useful idea can I take from their feedback?'],
+['Make space for feedback','Curiosity makes improvement possible.','Ask someone you trust how you could improve one thing you’ve been working on. Give yourself a moment to listen before you reply.','What’s one suggestion I’d like to try?'],
 ['Help quietly','Kindness can be simple and unseen.','Identify one small task that would ease someone’s day and offer to help.','What did I notice about the other person’s needs?'],
 ['Keep a promise','Reliability is built one promise at a time.','Choose one commitment you made and follow through on it today.','How did I make myself more dependable?'],
 ['Ask a better question','A thoughtful question can open a new path.','In your next discussion, ask an open question beginning with what or how.','What did the answer teach me?'],
@@ -50,7 +50,142 @@ const dayMs=86400000, dateNum=s=>Date.parse(s+'T00:00:00Z')/dayMs, iso=n=>new Da
 let state={done:{},notes:{}};try{const saved=JSON.parse(localStorage.getItem(key)||'null');if(saved&&saved.done&&saved.notes)state=saved}catch(e){}
 let today=localDay(),selected=today,limit=7;const $=id=>document.getElementById(id);
 function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch(e){$('status').textContent='Browser storage is unavailable.'}}
-function promptFor(d){const i=dateNum(d)-dateNum(start);return practices[((i%practices.length)+practices.length)%practices.length]}
+const weekendStart = dateNum('2026-12-26'); // Saturday in India
+const weekends = [
+  [
+    {
+      "title": "Picture a calmer evening",
+      "lead": "What would you love to have time for tonight?",
+      "practice": "Picture an ordinary moment you’d like to enjoy. Maybe you’re still at the dinner table, laughing long after the plates are empty.",
+      "question": "What did you notice once you gave that worry a time of its own?",
+      "steps": "If a worry keeps coming up, write it down and choose a time to come back to it. When you sit down tonight, give yourself a chance to enjoy what’s in front of you.",
+      "example": "“I’ll check the bill tomorrow at ten. Tonight I want to hear how that story ends.”",
+      "message": "You can care about an unfinished task and still enjoy your evening."
+    },
+    {
+      "title": "Let the conversation end",
+      "lead": "Sometimes a conversation carries on in your head long after you’ve said goodbye.",
+      "practice": "Think of a moment you keep replaying. Write a sentence about what hurt.",
+      "question": "Which part of that exchange are you ready to set down?",
+      "steps": "Add a line about what you need now. Read it once, then close the notebook.",
+      "example": "“I felt left out when the plans changed. I need a little time before I talk about it.”",
+      "message": "You can take your feelings seriously and give yourself a break from the replay."
+    }
+  ],
+  [
+    {
+      "title": "Picture yourself starting",
+      "lead": "A wish feels closer when you can picture the first five minutes.",
+      "practice": "Imagine yourself beginning something you’ve wanted to try.",
+      "question": "Which detail helped you get started?",
+      "steps": "Pick one detail from that picture and make it real today.",
+      "example": "If you see yourself sketching by the window, take a pencil there and draw the outline of your cup.",
+      "message": "You’re allowed to be a beginner at something you’ve dreamed about for years."
+    },
+    {
+      "title": "Soften a harsh thought",
+      "lead": "You deserve the patience you offer a friend.",
+      "practice": "Catch one unkind sentence you’ve been saying to yourself.",
+      "question": "What felt possible after you changed the words?",
+      "steps": "Rewrite it the way you’d speak to someone you love who made the same mistake.",
+      "example": "“I missed the call. I can ring back and explain what happened.”",
+      "message": "One mistake is a small part of a much longer story."
+    }
+  ],
+  [
+    {
+      "title": "Make time for a friendship",
+      "lead": "Think of someone whose laugh you miss.",
+      "practice": "Picture the two of you catching up. Where are you sitting? What are you doing?",
+      "question": "How did it feel to reach out?",
+      "steps": "Turn that picture into a simple invitation with a time and a place.",
+      "example": "“I’m walking around the lake on Tuesday morning. I’d love some company if you’re free.”",
+      "message": "A friendship can find its way back into your week through one ordinary invitation."
+    },
+    {
+      "title": "Leave the rush at the door",
+      "lead": "Even a good day can leave you feeling wound up.",
+      "practice": "Before moving into the next part of your day, take a quiet minute.",
+      "question": "What did you notice when you slowed down?",
+      "steps": "Feel your feet on the floor. Relax your jaw and name one sound you can hear.",
+      "example": "After closing your laptop, sit still long enough to hear the fan or the birds outside.",
+      "message": "You can choose a gentler pace for the next few minutes."
+    }
+  ],
+  [
+    {
+      "title": "Find your voice",
+      "lead": "Think of one idea you’d like someone to hear.",
+      "practice": "Imagine a conversation where you speak up. What would you say first?",
+      "question": "Which words sounded most like you?",
+      "steps": "Write the first sentence in your own words and practise it aloud once.",
+      "example": "“I’d like to try this with a smaller group first, so we can hear from everyone.”",
+      "message": "Your voice belongs in the conversation, even when it shakes a little."
+    },
+    {
+      "title": "Set down someone else’s mood",
+      "lead": "It’s easy to carry the tension from a difficult exchange into the rest of your day.",
+      "practice": "Think of a tense moment. Name the part you can take responsibility for.",
+      "question": "What can you let the other person handle?",
+      "steps": "Put what you can do and what belongs to the other person into two short sentences.",
+      "example": "“I can apologise for my impatient tone. They can decide when they’re ready to talk.”",
+      "message": "You can be kind to someone and still give yourself space."
+    }
+  ],
+  [
+    {
+      "title": "Make room for a quiet morning",
+      "lead": "Imagine waking up with a few minutes to yourself.",
+      "practice": "Decide how you’d like to spend those first minutes tomorrow.",
+      "question": "What did you change to make that morning easier?",
+      "steps": "Before bed, arrange one thing that will help you follow through.",
+      "example": "Leave your book where you usually put your phone so it’s the first thing you reach for.",
+      "message": "A little care tonight can turn an ordinary morning into one you look forward to."
+    },
+    {
+      "title": "Take the sting out of comparison",
+      "lead": "Sometimes someone else’s good news brings up an ache of your own.",
+      "practice": "Think of a recent moment when you felt behind.",
+      "question": "What does that feeling tell you about what you want?",
+      "steps": "Finish the sentence “I wish I had more time for…” and see what comes up.",
+      "example": "“I saw those holiday photos and realised how much I miss being outdoors.”",
+      "message": "You can be happy for someone and still long for something of your own."
+    }
+  ],
+  [
+    {
+      "title": "Imagine a small win",
+      "lead": "Pick something you’d love to finish this week.",
+      "practice": "Picture the moment you’ll know it’s done. What will you be able to see or hold?",
+      "question": "Which part of your goal feels closer now?",
+      "steps": "Work backwards to the smallest step you can take in ten minutes. Do that part today.",
+      "example": "If you picture handing someone a printed photo, choose the picture and save it in a folder for printing.",
+      "message": "Even a big dream has a first step small enough for an ordinary day."
+    },
+    {
+      "title": "Give disappointment a little space",
+      "lead": "It can hurt when something you cared about falls through.",
+      "practice": "Name one thing you were looking forward to that didn’t happen.",
+      "question": "What would feel kind to you today?",
+      "steps": "Write down what you hoped for and why it mattered. Give yourself a minute with that thought.",
+      "example": "“I was really looking forward to lunch together. I miss our long conversations.”",
+      "message": "You’re allowed to miss what you hoped would happen."
+    }
+  ]
+];
+
+function promptFor(day) {
+  const elapsed = dateNum(day) - weekendStart;
+  const weekday = elapsed % 7;
+  if (elapsed >= 0 && weekday < 2) {
+    const week = Math.floor(elapsed / 7) % weekends.length;
+    const entry = weekends[week][weekday];
+    const topic = weekday === 0 ? 'Manifestation' : 'Letting go of negative energy';
+    return [entry.title, entry.lead, entry.practice, entry.question, entry, topic];
+  }
+  const offset = dateNum(day) - dateNum(start);
+  return practices[((offset % practices.length) + practices.length) % practices.length];
+}
 const guidance = {
   "Listen fully": {
     "steps": "Let the person finish. Repeat one detail in your own words and give them a chance to correct you before you offer advice.",
@@ -208,12 +343,13 @@ const guidance = {
     "message": "A small kindness to your future self can change the start of a day."
   }
 };
-function showGuidance(title) {
-  const entry = guidance[title];
+function showGuidance(entry) {
   $('steps').textContent = entry.steps;
   $('example').textContent = entry.example;
   $('inspiration').textContent = entry.message;
 }
-function render(){const p=promptFor(selected);showGuidance(p[0]);$('todayLabel').textContent=fmt(today)+' · India';$('dayLabel').textContent=selected===today?'Today’s practice':fmt(selected);$('activity').textContent=p[0];$('motivation').textContent=p[1];$('practice').textContent=p[2];$('question').textContent=p[3];$('note').value=state.notes[selected]||'';const done=!!state.done[selected];$('done').textContent=done?'✓ Completed · Undo':'Mark as done';$('status').textContent=done?'Practice completed.':'';const completed=Object.keys(state.done).filter(d=>state.done[d]&&d>=start&&d<=today);$('total').textContent=completed.length;let n=dateNum(today),streak=0;if(!state.done[iso(n)])n--;while(n>=dateNum(start)&&state.done[iso(n)]){streak++;n--}$('streak').textContent=streak;const root=$('entries');root.replaceChildren();const count=Math.max(1,dateNum(today)-dateNum(start)+1);for(let i=0;i<Math.min(limit,count);i++){const d=iso(dateNum(today)-i),b=document.createElement('button');b.className='entry';b.type='button';b.setAttribute('aria-current',String(d===selected));const label=document.createElement('span'),name=document.createElement('strong'),sub=document.createElement('small'),badge=document.createElement('span');name.textContent=promptFor(d)[0];sub.textContent=fmt(d)+(d===today?' · Today':'');badge.className='pill';badge.textContent=state.done[d]?'Done':'Open';label.append(name,sub);b.append(label,badge);b.onclick=()=>{selected=d;render();$('activity').scrollIntoView({behavior:'smooth',block:'start'})};root.append(b)}$('more').classList.toggle('hidden',limit>=count)}
+function render(){const p=promptFor(selected);showGuidance(p[4] || guidance[p[0]]);$('todayLabel').textContent=fmt(today)+' · India';const dateLabel = selected === today ? 'Today’s practice' : fmt(selected);
+  $('dayLabel').textContent = p[5] ? dateLabel + ' · ' + p[5] : dateLabel;
+  $('activity').textContent=p[0];$('motivation').textContent=p[1];$('practice').textContent=p[2];$('question').textContent=p[3];$('note').value=state.notes[selected]||'';const done=!!state.done[selected];$('done').textContent=done?'✓ Completed · Undo':'Mark as done';$('status').textContent=done?'Practice completed.':'';const completed=Object.keys(state.done).filter(d=>state.done[d]&&d>=start&&d<=today);$('total').textContent=completed.length;let n=dateNum(today),streak=0;if(!state.done[iso(n)])n--;while(n>=dateNum(start)&&state.done[iso(n)]){streak++;n--}$('streak').textContent=streak;const root=$('entries');root.replaceChildren();const count=Math.max(1,dateNum(today)-dateNum(start)+1);for(let i=0;i<Math.min(limit,count);i++){const d=iso(dateNum(today)-i),b=document.createElement('button');b.className='entry';b.type='button';b.setAttribute('aria-current',String(d===selected));const label=document.createElement('span'),name=document.createElement('strong'),sub=document.createElement('small'),badge=document.createElement('span');name.textContent=promptFor(d)[0];sub.textContent=fmt(d)+(d===today?' · Today':'');badge.className='pill';badge.textContent=state.done[d]?'Done':'Open';label.append(name,sub);b.append(label,badge);b.onclick=()=>{selected=d;render();$('activity').scrollIntoView({behavior:'smooth',block:'start'})};root.append(b)}$('more').classList.toggle('hidden',limit>=count)}
 $('done').onclick=()=>{if(state.done[selected])delete state.done[selected];else state.done[selected]=true;save();render()};$('note').oninput=()=>{state.notes[selected]=$('note').value;save()};$('more').onclick=()=>{limit+=14;render()};window.addEventListener('storage',e=>{if(e.key===key&&e.newValue){try{state=JSON.parse(e.newValue);render()}catch(err){}}});setInterval(()=>{const d=localDay();if(d!==today){if(selected===today)selected=d;today=d;render()}},60000);render();
 </script></body></html>
