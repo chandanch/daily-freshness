@@ -22,10 +22,89 @@
 <link rel="icon" type="image/svg+xml" sizes="any" href="./favicon.svg">
 <style>
 :root{color-scheme:light;--bg:#f5f2e9;--ink:#183a35;--muted:#526a62;--paper:#fffdf6;--line:#d6ddd0;--green:#20594b;--accent:#dca84c;--soft:#e3ece0;--shadow:0 12px 32px #173b3610}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,textarea{font:inherit}button{cursor:pointer}button:focus-visible,textarea:focus-visible{outline:3px solid #b47a21;outline-offset:3px}.wrap{max-width:1060px;margin:auto;padding:0 26px}.top{border-bottom:1px solid var(--line)}.bar{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:12px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.04em;font-size:1.35rem}.logo{width:40px;height:40px;border-radius:14px;background:var(--green);color:#ffe0a0;display:grid;place-items:center}.logo svg{width:26px}.tag{font-size:.78rem;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}.hero{margin:34px 0 24px;border-radius:25px;background:#173b36;color:#fff9e9;position:relative;overflow:hidden;padding:38px 38px 32px;min-height:248px;box-shadow:var(--shadow)}.hero:after{content:"";position:absolute;width:240px;height:240px;right:32px;bottom:-125px;border-radius:50%;background:#e4b55d;box-shadow:0 0 0 22px #e4b55d25,0 0 0 46px #e4b55d14;pointer-events:none}.hero .tag{color:#d8e6d3}.hero h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(2.25rem,5vw,4rem);line-height:1.08;letter-spacing:-.045em;margin:16px 0 10px;max-width:740px;position:relative;z-index:1}.hero p{color:#e2eddf;max-width:600px;margin:0;position:relative;z-index:1}.layout{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(230px,1fr);gap:22px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:var(--shadow)}.eyebrow{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}.card h2,.card h3{font-family:Georgia,serif;font-weight:500;letter-spacing:-.035em;line-height:1.2}.card h2{font-size:2.15rem;margin:9px 0 8px}.card h3{font-size:1.5rem;margin:0 0 12px}.lead{font-size:1.08rem;color:var(--muted);margin:0 0 23px}.step{border-top:1px solid var(--line);padding:17px 0 8px}.step p{margin:5px 0 12px}.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:17px}.primary,.quiet{border-radius:12px;padding:10px 16px;font-weight:650;border:1px solid var(--green)}.primary{background:var(--green);color:white}.quiet{color:var(--green);background:transparent}.primary:hover,.quiet:hover{filter:brightness(.93)}.status{font-size:.9rem;color:var(--muted)}.side{display:grid;gap:18px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{background:var(--soft);border-radius:13px;padding:13px}.num{font:500 2rem/1.2 Georgia,serif}.stat small{color:var(--muted)}.archive{margin:25px 0 40px}.archive-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.archive-head h2{font:500 1.85rem Georgia,serif;margin:0}.entry{width:100%;display:flex;align-items:center;justify-content:space-between;text-align:left;gap:12px;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:15px 18px;border-radius:13px;margin:8px 0}.entry[aria-current=true]{border:2px solid var(--green)}.entry small{display:block;color:var(--muted)}.pill{font-size:.75rem;border-radius:20px;background:var(--soft);padding:4px 10px;white-space:nowrap}.note{width:100%;resize:vertical;min-height:85px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:10px;margin-top:8px}.foot{border-top:1px solid var(--line);padding:18px 0 25px;color:var(--muted);font-size:.85rem}.hidden{display:none!important}@media(max-width:700px){.wrap{padding:0 16px}.layout{grid-template-columns:1fr}.hero{padding:26px 22px;min-height:210px;margin-top:20px}.hero:after{width:130px;height:130px;right:-50px;bottom:-80px}.card{padding:20px}.bar{min-height:64px}.bar .tag{display:none}}@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#14241f;--ink:#e5eee2;--muted:#b2c4b8;--paper:#1d3029;--line:#3c5044;--green:#78b59b;--soft:#293e33;--shadow:none}.primary{color:#14241f}.logo{color:#173b36}.hero{background:#173b36}}
-#tips{padding-inline-start:1.3em;margin:12px 0 18px}#tips li{padding-inline-start:.3em;margin-block:8px}#tips li::marker{color:var(--green)}.example{border-inline-start:3px solid var(--accent);padding:8px 16px;margin:16px 0;background:var(--soft)}.thought{background:#173b36;color:#fff9e9}.thought h3{color:#efce91;font:650 .9rem system-ui}.thought p{font:1.45rem/1.45 Georgia,serif;margin:0}</style></head><body><header class="top"><div class="wrap bar"><div class="brand"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 23h24M8 19a8 8 0 0 1 16 0M16 4v4M5 9l3 3M27 9l-3 3"/></svg></span>Daily Freshness</div><span class="tag">Growth journal</span></div></header>
-<main class="wrap"><section class="hero"><div class="tag" id="todayLabel"></div><h1>Small steps, better days.</h1><p>Take a few minutes for yourself and the people you care about.</p></section>
-<div class="layout"><section class="card" aria-labelledby="activity"><div class="eyebrow" id="dayLabel"></div><h2 id="activity"></h2><p class="lead" id="motivation"></p><div class="step"><div class="eyebrow">Try this</div><p id="practice"></p><ul id="tips"></ul><div class="example"><strong>For example</strong><p id="example"></p></div></div><div class="step"><div class="eyebrow">Reflect</div><p id="question"></p><label for="note" class="status">Your private notes (optional)</label><textarea id="note" class="note" placeholder="Write a few thoughts…"></textarea></div><div class="actions"><button id="done" class="primary" type="button"></button><span id="status" class="status" role="status"></span></div></section>
-<aside class="side"><section class="card thought"><h3>A thought for the day</h3><p id="inspiration"></p></section><section class="card"><h3>Your progress</h3><div class="stats"><div class="stat"><div class="num" id="total">0</div><small>Days done</small></div><div class="stat"><div class="num" id="streak">0</div><small>Day streak</small></div></div><p class="status">Each completed practice counts toward your streak.</p></section><section class="card"><h3>How it works</h3><p>Try the activity when you have a few minutes. You can jot down a thought or simply mark it done.</p><p class="status">Progress and notes stay in this browser on this device. Clearing browser data removes them.</p></section></aside></div>
+#tips{padding-inline-start:1.3em;margin:12px 0 18px}#tips li{padding-inline-start:.3em;margin-block:8px}#tips li::marker{color:var(--green)}.example{border-inline-start:3px solid var(--accent);padding:8px 16px;margin:16px 0;background:var(--soft)}
+.thought {text-align:center;padding:8px 12px 30px;scroll-margin-top:18px}
+.thought h2 {display:flex;gap:14px;align-items:center;justify-content:center;margin:0 0 12px;color:var(--green)}
+.thought h2::before,.thought h2::after {content:"";background:var(--accent);height:1px;width:clamp(26px,7vw,74px)}
+.thought p {font:clamp(1.35rem,2.6vw,1.8rem)/1.34 Georgia,serif;letter-spacing:-.018em;max-width:760px;text-wrap:balance;margin:0 auto}
+#closingThought {border-top:1px solid var(--line);padding-top:18px;margin:22px 0 0;color:var(--green);font:italic 1.18rem/1.5 Georgia,serif}
+@media(max-width:700px){.thought{padding:2px 4px 24px}.thought h2{font-size:.7rem;gap:10px}}
+
+@media(max-width:960px){
+  .hero:not(.new-year)::after {width:130px;height:130px;right:-34px;bottom:-109px}
+}
+/* New Year's Day, 2027 */
+.hero.new-year {isolation:isolate;background:linear-gradient(115deg,#102e35,#174a49);padding:38px 4% 54px}
+.new-year.hero::after {display:none}
+.new-year .tag {position:relative;z-index:1;color:#ffdfa0;letter-spacing:.14em}
+.new-year h1 {font-size:clamp(2.15rem,5.65vw,3.9rem);margin:15px 0 12px}
+.new-year h1 span {color:#ffcf78;white-space:nowrap}
+.new-year p {max-width:min(53%,455px);text-wrap:balance;color:#fff8e7;font-size:1.05rem}
+.ny-sky {position:absolute;inset:auto 0 0 auto;width:100%;height:auto;overflow:visible;pointer-events:none;z-index:-1}
+
+@media(max-width:700px){
+  .hero.new-year {padding:24px 20px 155px;text-align:center}
+  .new-year h1 {font-size:clamp(2rem,8.8vw,3rem);text-wrap:balance}
+  .new-year p {max-width:100%;font-size:1rem}
+  .ny-sky {height:155px;width:620px;right:calc(50% - 124px)}
+}
+@media(max-width:370px){
+  .new-year h1 span {display:block;font-size:1.28em}
+}
+@media(prefers-reduced-motion:no-preference){
+  .new-year .ny-sun {animation:ny-rise 2.8s ease-out both}
+  .new-year .ny-burst {transform-box:fill-box;transform-origin:center;animation:ny-bloom 2s ease-out both}
+  .new-year .ny-late {animation-delay:.65s}
+  .new-year .ny-stars {animation:ny-glow 2s ease-in-out 2}
+}
+@keyframes ny-rise {from{transform:translateY(45px);opacity:.55}}
+@keyframes ny-bloom {0%{transform:scale(.1);opacity:0}35%{opacity:1}100%{transform:scale(1);opacity:.7}}
+@keyframes ny-glow {50%{opacity:.3}}
+
+.hero:not(.new-year) .ny-sky {display:none}
+</style></head><body><header class="top"><div class="wrap bar"><div class="brand"><span class="logo" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 23h24M8 19a8 8 0 0 1 16 0M16 4v4M5 9l3 3M27 9l-3 3"/></svg></span>Daily Freshness</div><span class="tag">Growth journal</span></div></header>
+<main class="wrap"><section class="hero" id="hero">
+<svg class="ny-sky" viewBox="0 0 1000 250" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="dawn"><stop stop-color="#ffc46e"/><stop offset=".35" stop-color="#fa9f61" stop-opacity=".65"/><stop offset="1" stop-color="#ec9960" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff6bc"/><stop offset="1" stop-color="#ffb451"/></linearGradient>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#86a68a"/><stop offset="1" stop-color="#266660"/></linearGradient>
+    <path id="spark" d="M0-6Q.5-.5 5 0Q.5.5 0 6Q-.5.5-5 0Q-.5-.5 0-6" fill="#ffe6a4"/>
+    <g id="rays" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+      <path d="M0-36v15M0 36V21M-36 0h15M36 0H21M-25-25l10 10M25 25L15 15M25-25L15-15M-25 25L-15 15"/>
+      <path transform="rotate(22.5)" d="M0-27v14M0 27V13M-27 0h14M27 0H13M-19-19l10 10M19 19L9 9M19-19L9-9M-19 19L-9 9"/>
+      <circle r="42" stroke-dasharray=".5 16" stroke-width="2.5"/>
+    </g>
+  </defs>
+  <ellipse cx="800" cy="196" rx="248" ry="196" fill="url(#dawn)"/>
+  <g class="ny-stars">
+    <use href="#spark" x="598" y="120"/><use href="#spark" x="774" y="43"/>
+    <use href="#spark" x="970" y="93"/><use href="#spark" x="721" y="106"/>
+    <use href="#spark" x="854" y="87"/><use href="#spark" x="638" y="33"/>
+    <path d="M610 77h.1M744 65h.1M704 24h.1M934 111h.1M833 28h.1M878 43h.1M660 133h.1M786 87h.1M957 25h.1" stroke="#ffda8d" stroke-linecap="round" stroke-width="3"/>
+  </g>
+  <g transform="translate(692 72) scale(.83)" color="#ffcc81"><use class="ny-burst ny-late" href="#rays"/></g>
+  <g transform="translate(910 66) scale(1.16)" color="#ffe098"><use class="ny-burst" href="#rays"/></g>
+  <g class="ny-sun">
+    <circle cx="800" cy="179" r="72" fill="none" stroke="#ffdf89" opacity=".42"/>
+    <circle cx="800" cy="179" r="62" fill="#ffde90" opacity=".24"/>
+    <circle cx="800" cy="179" r="52" fill="url(#sun)"/>
+  </g>
+  <path fill="#658678" d="M540 220Q597 191 651 180T727 170Q758 184 787 187Q843 185 886 160T1000 129Q1100 151 1170 104T1400 121V250H540Z"/>
+  <path fill="#386b60" d="M367 250Q494 227 560 193T700 195L808 204Q871 170 920 174T1000 150Q1080 132 1170 160T1400 146V250Z"/>
+  <path fill="url(#water)" d="M569 195H1400V250H569Z"/>
+  <path stroke="#ffda8a" stroke-linecap="round" stroke-width="3" d="M755 196h95m-86 6h64m-50 7h57m-70 8h46m8 0h10m-44 8h26m-40 7h35m-14 9h24"/>
+  <path fill="#1e514b" d="M0 239Q114 215 288 233Q430 247 531 205T757 209Q614 213 567 250H0ZM855 205Q942 187 1000 166Q1095 143 1170 158T1400 173V245Z"/>
+  <path fill="#103c39" d="M0 227Q121 252 273 241T515 218Q632 217 740 250H0ZM831 250Q902 232 933 208T1000 189Q1090 205 1170 168T1400 182V250Z"/>
+</svg>
+<div class="tag" id="todayLabel"></div><div id="regularGreeting"><h1>Small steps, better days.</h1><p>Take a few minutes for yourself and the people you care about.</p></div>
+<div id="newYearGreeting" hidden><h1>Happy New Year <span>2027!</span></h1><p>May you find time for the people you love and the dreams you’ve been saving for someday.</p></div></section>
+<section class="thought" id="thought" aria-labelledby="thoughtTitle">
+  <h2 class="eyebrow" id="thoughtTitle">Thought for the day</h2>
+  <p id="inspiration"></p>
+</section>
+<div class="layout"><section class="card" aria-labelledby="activity"><div class="eyebrow" id="dayLabel"></div><h2 id="activity"></h2><p class="lead" id="motivation"></p><div class="step"><div class="eyebrow">Try this</div><p id="practice"></p><ul id="tips"></ul><div class="example"><strong>For example</strong><p id="example"></p></div></div><div class="step"><div class="eyebrow">Reflect</div><p id="question"></p><label for="note" class="status">Your private notes (optional)</label><textarea id="note" class="note" placeholder="Write a few thoughts…"></textarea></div><div class="actions"><button id="done" class="primary" type="button"></button><span id="status" class="status" role="status"></span></div><p id="closingThought" hidden></p></section>
+<aside class="side"><section class="card"><h3>Your progress</h3><div class="stats"><div class="stat"><div class="num" id="total">0</div><small>Days done</small></div><div class="stat"><div class="num" id="streak">0</div><small>Day streak</small></div></div><p class="status">Each completed practice counts toward your streak.</p></section><section class="card"><h3>How it works</h3><p>Try the activity when you have a few minutes. You can jot down a thought or simply mark it done.</p><p class="status">Progress and notes stay in this browser on this device. Clearing browser data removes them.</p></section></aside></div>
 <section class="archive"><div class="archive-head"><h2>Recent practices</h2><button type="button" id="more" class="quiet">Show more</button></div><div id="entries"></div></section></main><footer class="foot"><div class="wrap">Daily Freshness · One practice at a time · Dates follow Asia/Kolkata</div></footer>
 <script>
 const practices=[
@@ -240,7 +319,33 @@ const weekends = [
   ]
 ];
 
+const newYearDay = '2027-01-01';
+const newYearEntry = {
+  "title": "Bring a favourite moment into 2027",
+  "lead": "Happy New Year! I hope you get to hear a laugh you’ve been missing.",
+  "practice": "As you scroll through New Year greetings, think of a moment from last year you’d love to live again. Maybe you sat on the steps with a friend, talking until your tea went cold. If it’s been a while, it can feel awkward to reach out. Try telling them what you remember and inviting them to do it again.",
+  "example": "“Happy New Year! Remember how we sat on your steps and talked until our tea went cold? I’d love another afternoon like that. Are you free on Sunday?”",
+  "tips": [
+    "Start with one detail that would make them smile.",
+    "Offer a time you can set aside, even if it’s only ten minutes.",
+    "If you live far apart, suggest a call over tea. You can each bring your own cup."
+  ],
+  "question": "What made that moment worth repeating for you?",
+  "message": "Sometimes the best clue to what you want from a new year is a little moment you’d love to live again.",
+  "closing": "Today, someone could find out that a day they thought was ordinary meant the world to you."
+};
+function showGreeting() {
+  const isNewYear = today === newYearDay;
+  $('hero').classList.toggle('new-year', isNewYear);
+  $('regularGreeting').hidden = isNewYear;
+  $('newYearGreeting').hidden = !isNewYear;
+}
+
 function promptFor(day) {
+  if (day === newYearDay) {
+    const e = newYearEntry;
+    return [e.title, e.lead, e.practice, e.question, e, 'New Year'];
+  }
   const elapsed = dateNum(day) - weekendStart;
   const weekday = elapsed % 7;
   if (elapsed >= 0 && weekday < 2) {
@@ -540,9 +645,22 @@ function showGuidance(entry) {
   }));
   $('example').textContent = entry.example;
   $('inspiration').textContent = entry.message;
+  $('closingThought').textContent = entry.closing || '';
+  $('closingThought').hidden = !entry.closing;
 }
-function render(){const p=promptFor(selected);showGuidance(p[4] || guidance[p[0]]);$('todayLabel').textContent=fmt(today)+' · India';const dateLabel = selected === today ? 'Today’s practice' : fmt(selected);
+function render(){showGreeting();const p=promptFor(selected);showGuidance(p[4] || guidance[p[0]]);$('todayLabel').textContent=fmt(today)+' · India';const dateLabel = selected === today ? 'Today’s practice' : fmt(selected);
   $('dayLabel').textContent = p[5] ? dateLabel + ' · ' + p[5] : dateLabel;
-  $('activity').textContent=p[0];$('motivation').textContent=p[1];$('practice').textContent=p[2];$('question').textContent=p[3];$('note').value=state.notes[selected]||'';const done=!!state.done[selected];$('done').textContent=done?'✓ Completed · Undo':'Mark as done';$('status').textContent=done?'Practice completed.':'';const completed=Object.keys(state.done).filter(d=>state.done[d]&&d>=start&&d<=today);$('total').textContent=completed.length;let n=dateNum(today),streak=0;if(!state.done[iso(n)])n--;while(n>=dateNum(start)&&state.done[iso(n)]){streak++;n--}$('streak').textContent=streak;const root=$('entries');root.replaceChildren();const count=Math.max(1,dateNum(today)-dateNum(start)+1);for(let i=0;i<Math.min(limit,count);i++){const d=iso(dateNum(today)-i),b=document.createElement('button');b.className='entry';b.type='button';b.setAttribute('aria-current',String(d===selected));const label=document.createElement('span'),name=document.createElement('strong'),sub=document.createElement('small'),badge=document.createElement('span');name.textContent=promptFor(d)[0];sub.textContent=fmt(d)+(d===today?' · Today':'');badge.className='pill';badge.textContent=state.done[d]?'Done':'Open';label.append(name,sub);b.append(label,badge);b.onclick=()=>{selected=d;render();$('activity').scrollIntoView({behavior:'smooth',block:'start'})};root.append(b)}$('more').classList.toggle('hidden',limit>=count)}
-$('done').onclick=()=>{if(state.done[selected])delete state.done[selected];else state.done[selected]=true;save();render()};$('note').oninput=()=>{state.notes[selected]=$('note').value;save()};$('more').onclick=()=>{limit+=14;render()};window.addEventListener('storage',e=>{if(e.key===key&&e.newValue){try{state=JSON.parse(e.newValue);render()}catch(err){}}});setInterval(()=>{const d=localDay();if(d!==today){if(selected===today)selected=d;today=d;render()}},60000);render();
+  $('activity').textContent=p[0];$('motivation').textContent=p[1];$('practice').textContent=p[2];$('question').textContent=p[3];$('note').value=state.notes[selected]||'';const done=!!state.done[selected];$('done').textContent=done?'✓ Completed · Undo':'Mark as done';$('status').textContent=done?'Practice completed.':'';const completed=Object.keys(state.done).filter(d=>state.done[d]&&d>=start&&d<=today);$('total').textContent=completed.length;let n=dateNum(today),streak=0;if(!state.done[iso(n)])n--;while(n>=dateNum(start)&&state.done[iso(n)]){streak++;n--}$('streak').textContent=streak;const root=$('entries');root.replaceChildren();const count=Math.max(1,dateNum(today)-dateNum(start)+1);for(let i=0;i<Math.min(limit,count);i++){const d=iso(dateNum(today)-i),b=document.createElement('button');b.className='entry';b.type='button';b.setAttribute('aria-current',String(d===selected));const label=document.createElement('span'),name=document.createElement('strong'),sub=document.createElement('small'),badge=document.createElement('span');name.textContent=promptFor(d)[0];sub.textContent=fmt(d)+(d===today?' · Today':'');badge.className='pill';badge.textContent=state.done[d]?'Done':'Open';label.append(name,sub);b.append(label,badge);b.onclick=()=>{selected=d;render();$('thought').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})};root.append(b)}$('more').classList.toggle('hidden',limit>=count)}
+$('done').onclick=()=>{if(state.done[selected])delete state.done[selected];else state.done[selected]=true;save();render()};$('note').oninput=()=>{state.notes[selected]=$('note').value;save()};$('more').onclick=()=>{limit+=14;render()};window.addEventListener('storage',e=>{if(e.key===key&&e.newValue){try{state=JSON.parse(e.newValue);render()}catch(err){}}});
+function refreshDay() {
+  const day = localDay();
+  if (day === today) return;
+  if (selected === today) selected = day;
+  today = day;
+  render();
+}
+window.addEventListener('pageshow', refreshDay);
+document.addEventListener('visibilitychange', refreshDay);
+setInterval(refreshDay, 60000);
+render();
 </script></body></html>
